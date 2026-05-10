@@ -1,0 +1,29 @@
+/* Layout styles - header, footer, navigation, etc. */
+
+/* Header styles */
+.header {
+  transition: all 0.5s;
+  background: #fff;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation */
+.navmenu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Footer */
+.footer {
+  background: #0d1d38;
+  color: #fff;
+  padding: 60px 0 30px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .header {
+    padding: 10px 0;
+  }
+}
